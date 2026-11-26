@@ -37,4 +37,7 @@
   <class name="edm::Wrapper<std::vector<eec::UnbinnedResult<1> > >"/>
   <class name="edm::Wrapper<std::vector<eec::UnbinnedResult<2> > >"/>
   <class name="edm::Wrapper<std::vector<eec::UnbinnedResult<3> > >"/>
+
+  <class name="std::vector<reco::CompositePtrCandidate>"/>
+  <class name="edm::Wrapper<std::vector<reco::CompositePtrCandidate> >"/>
 </lcgdict>
