@@ -11,7 +11,7 @@ namespace srothman {
     std::int8_t charge = 0;
     std::int32_t pdgId = 0;
     float puppiWeight = 1;
-    // Index in the source candidate collection (packedPFCandidates or packedGenParticles).
+    // Index in the source candidate collection, or in the concatenation src + extraSrcs of a jet-free collection.
     std::uint32_t srcIdx = 0;
   };
 
